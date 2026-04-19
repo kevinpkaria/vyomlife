@@ -200,20 +200,9 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div
-            className="regs__grid"
-            style={{ gridTemplateColumns: "repeat(3, 1fr)" }}
-          >
-            {WHY.map((w, i) => (
-              <div
-                className="regs__item"
-                key={w.h}
-                style={{
-                  borderRight:
-                    (i + 1) % 3 === 0 ? "none" : undefined,
-                  borderTop: i >= 3 ? "1px solid var(--rule)" : undefined,
-                }}
-              >
+          <div className="why-grid">
+            {WHY.map((w) => (
+              <div className="regs__item" key={w.h}>
                 <div className="cap">{w.cap}</div>
                 <h4>{w.h}</h4>
                 <p>{w.p}</p>

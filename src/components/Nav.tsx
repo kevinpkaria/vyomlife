@@ -127,17 +127,30 @@ export default function Nav() {
           </ul>
 
           <div className="mnav__foot">
-            <Link
-              href="/contact#sample"
-              className="btn btn--solid"
-              onClick={() => setOpen(false)}
-              style={{ borderColor: "var(--amber)", background: "var(--amber)", color: "var(--ink)" }}
-            >
-              Request a sample
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <path d="M1 13L13 1M4 1h9v9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-              </svg>
-            </Link>
+            <div className="mnav__ctas">
+              <Link
+                href="/contact"
+                className="btn btn--ghost"
+                onClick={() => setOpen(false)}
+                style={{ borderColor: "rgba(242,236,220,.35)", color: "var(--paper-soft)" }}
+              >
+                Partner with us
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M1 13L13 1M4 1h9v9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+                </svg>
+              </Link>
+              <Link
+                href="/contact#sample"
+                className="btn btn--solid"
+                onClick={() => setOpen(false)}
+                style={{ borderColor: "var(--amber)", background: "var(--amber)", color: "var(--ink)" }}
+              >
+                Request a sample
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M1 13L13 1M4 1h9v9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+                </svg>
+              </Link>
+            </div>
             <div className="mnav__meta">
               <div>hello@vyomlife.com</div>
               <div>+91 · 22 · 0000 · 0000</div>
