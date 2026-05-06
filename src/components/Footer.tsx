@@ -1,54 +1,58 @@
 import Link from "next/link";
 
-export default function Footer({ num = "01" }: { num?: string }) {
+export default function Footer() {
   return (
     <footer className="footer">
       <div className="shell">
-        <div className="footmega">
-          Vy&shy;om<em>life</em>
-          <sup>№ {num}</sup>
-        </div>
-
-        <div className="footgrid">
+        <div className="footer__top">
           <div>
-            <h5>Dispensary</h5>
+            <div className="footer__brand">
+              <img
+                src="/vyom-logo.png"
+                alt="Vyom"
+                width={150}
+                height={70}
+                style={{ objectFit: "contain", display: "block", filter: "brightness(1.05)" }}
+              />
+            </div>
             <p>
-              Vyomlife Healthcare Pvt. Ltd.
-              <br />
-              Mumbai · Maharashtra · India
+              Vyomlife Healthcare Pvt. Ltd.<br />
+              Mumbai, Maharashtra, India
             </p>
             <p>
-              Empowering health through science, scale and strategic
-              partnerships — one shipment, one study, one principal at a time.
+              Driven by science, defined by partnership. Connecting global
+              ingredient manufacturers to India&rsquo;s pharmaceutical and
+              nutraceutical industry.
             </p>
           </div>
           <div>
-            <h5>Navigate</h5>
-            <Link href="/">Index</Link>
+            <h5>Company</h5>
+            <Link href="/">Home</Link>
             <Link href="/about">About</Link>
-            <Link href="/segments">Market segments</Link>
-            <Link href="/segments#actives">Ingredient compendium</Link>
+            <Link href="/about#purpose">Our Purpose</Link>
+            <Link href="/about#values">Our Values</Link>
             <Link href="/contact">Contact</Link>
           </div>
           <div>
-            <h5>Operations</h5>
+            <h5>Capabilities</h5>
+            <Link href="/segments">Market Segments</Link>
+            <Link href="/segments#pharma">Pharmaceutical</Link>
+            <Link href="/segments#nutra">Nutraceutical</Link>
             <Link href="/about#regs">Regulatory &amp; Quality</Link>
-            <Link href="/about#supply">Supply chain</Link>
-            <Link href="/contact#partner">Partner with us</Link>
-            <Link href="/contact#sample">Request a sample</Link>
+            <Link href="/about#supply">Supply Chain</Link>
           </div>
           <div>
             <h5>Reach</h5>
-            <a href="mailto:hello@vyomlife.com">hello@vyomlife.com</a>
-            <a href="tel:+912200000000">+91 · 22 · 0000 · 0000</a>
+            <a href="mailto:info@vyomlife.com">info@vyomlife.com</a>
+            <a href="mailto:principals@vyomlife.com">principals@vyomlife.com</a>
+            <a href="tel:+912200000000">+91 22 0000 0000</a>
             <a href="#">LinkedIn ↗</a>
-            <a href="#">Newsletter ↗</a>
           </div>
         </div>
 
-        <div className="footbottom">
-          <div>© 2026 Vyomlife Healthcare · All rights reserved</div>
-          <div>GDP · GMP · WHO-GMP · ISO 9001:2015 · FSSAI</div>
+        <div className="footer__bottom">
+          <div>© 2026 Vyomlife Healthcare Pvt. Ltd. All rights reserved.</div>
+          <div>GDP &middot; GMP &middot; WHO-GMP &middot; ISO 9001:2015 &middot; FSSAI</div>
         </div>
       </div>
     </footer>

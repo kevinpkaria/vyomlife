@@ -20,19 +20,20 @@ export default function PartnerCTA({
     <section className="partner">
       <div className="shell">
         <div className="partner__inner">
-          <h2 className="partner__title">
-            {title ?? (
-              <>
-                Partner in thought.
-                <br />
-                <em>Expert</em> in execution.
-              </>
-            )}
-          </h2>
+          <div>
+            <span className="eyebrow">Partner with Vyom</span>
+            <h2 className="partner__title">
+              {title ?? (
+                <>
+                  Let&rsquo;s build the future of <span className="hl">health</span> together.
+                </>
+              )}
+            </h2>
+          </div>
           <div className="partner__right">
             <p className="partner__copy">
               {copy ??
-                "Whether you’re a global manufacturer looking for the right India partner, or a domestic brand searching for tomorrow’s actives — we’d like to meet you on a call, not a form."}
+                "If you are a global manufacturer looking for an India distribution partner, or a domestic formulator looking for quality ingredients, we would like to hear from you."}
             </p>
             <div className="partner__actions">
               <Link href={primaryHref} className="btn btn--solid">

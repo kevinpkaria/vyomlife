@@ -1,24 +1,24 @@
 const ITEMS = [
-  "GDP Certified",
-  "GMP Compliant",
-  "ISO 9001:2015",
+  "GDP",
+  "GMP",
   "WHO-GMP Aligned",
-  "Cold-Chain Monitored",
-  "Schedule M Ready",
+  "ISO 9001:2015",
+  "USP / EP Standards",
   "FSSAI Nutraceutical",
-  "Pharmacovigilance",
-  "Serialization Ready",
   "CDSCO Compliant",
+  "Schedule M Ready",
 ];
 
 export default function Marquee() {
-  const doubled = [...ITEMS, ...ITEMS];
   return (
-    <section className="marquee" aria-label="Credentials">
-      <div className="marquee__track">
-        {doubled.map((t, i) => (
-          <span key={i}>{t}</span>
-        ))}
+    <section className="logos" aria-label="Compliance & Certifications">
+      <div className="shell">
+        <div className="logos__inner">
+          <span className="logos__label">Compliance</span>
+          {ITEMS.map((t) => (
+            <span key={t} className="logos__item">{t}</span>
+          ))}
+        </div>
       </div>
     </section>
   );

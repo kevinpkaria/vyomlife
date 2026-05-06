@@ -2,175 +2,94 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Arrow from "@/components/Arrow";
 import PartnerCTA from "@/components/PartnerCTA";
+import PhotoBand from "@/components/PhotoBand";
 
 export const metadata: Metadata = {
-  title: "Market Segments — Vyomlife Pharmaceutical & Nutraceutical",
+  title: "Market Segments · Vyom Pharmaceutical & Nutraceutical",
   description:
-    "Pharmaceutical dosage forms and nutraceutical active ingredient families distributed by Vyomlife across India.",
+    "Vyom's pharmaceutical and nutraceutical product portfolio. Solid orals, liquid orals, topicals, injectables, medical devices, vitamins, minerals, herbal extracts, and more.",
 };
 
-type Item = { cap: string; h: string; p: string; svg: React.ReactNode };
+type Item = { cap: string; h: string; p: string };
 
 const PHARMA: Item[] = [
   {
-    cap: "Dosage · 01",
-    h: "Solid Orals.",
-    p: "Tablets, capsules, caplets, lozenges, chewables — temperature-controlled where required.",
-    svg: (
-      <>
-        <rect x="10" y="8" width="20" height="24" rx="10" />
-        <circle cx="20" cy="20" r="2" fill="#C8692A" />
-      </>
-    ),
+    cap: "Pharma · 01",
+    h: "Solid Orals",
+    p: "Tablets, capsules, caplets, lozenges, and chewables. Temperature-controlled where required, serialised where mandated.",
   },
   {
-    cap: "Dosage · 02",
-    h: "Liquid Orals.",
-    p: "Syrups, suspensions, solutions, and drops — light, moisture, and thermal conditions managed across transport.",
-    svg: (
-      <>
-        <path d="M14 8h12l-2 8-2 18H18l-2-18-2-8z" />
-        <line x1="14" y1="8" x2="26" y2="8" />
-      </>
-    ),
+    cap: "Pharma · 02",
+    h: "Liquid Orals",
+    p: "Syrups, suspensions, solutions, and drops. Light, moisture, and thermal conditions managed across transport.",
   },
   {
-    cap: "Dosage · 03",
-    h: "Topicals.",
-    p: "Creams, ointments, gels, lotions, and transdermal systems — dermatology, analgesia, and OTC categories.",
-    svg: (
-      <>
-        <rect x="8" y="14" width="24" height="18" rx="3" />
-        <path d="M12 14V10h16v4" />
-      </>
-    ),
+    cap: "Pharma · 03",
+    h: "Topicals",
+    p: "Creams, ointments, gels, lotions, and transdermal systems for dermatology, analgesia, and OTC categories.",
   },
   {
-    cap: "Dosage · 04",
-    h: "Injectables.",
-    p: "Ampoules, vials, pre-filled syringes — handled under validated cold-chain protocols and serialization.",
-    svg: (
-      <>
-        <path d="M4 24l10-10 12 12 10-10" />
-        <circle cx="14" cy="14" r="2" fill="#C8692A" />
-      </>
-    ),
+    cap: "Pharma · 04",
+    h: "Injectables",
+    p: "Ampoules, vials, and pre-filled syringes. Handled under validated cold-chain protocols with serialised tracking.",
   },
   {
-    cap: "Dosage · 05",
-    h: "Medical Devices.",
-    p: "From diagnostic consumables to device-drug combinations — documentation, sterility, and traceability assured.",
-    svg: (
-      <>
-        <rect x="6" y="10" width="28" height="20" rx="2" />
-        <circle cx="20" cy="20" r="4" />
-        <circle cx="20" cy="20" r="1" fill="#C8692A" />
-      </>
-    ),
-  },
-  {
-    cap: "Dosage · 06",
-    h: "Specialty & Orphan.",
-    p: "Niche therapies, cold-chain biologics, and specialty imports — bespoke handling, bespoke paperwork, zero drama.",
-    svg: (
-      <>
-        <path d="M20 6v28M6 20h28" />
-        <circle cx="20" cy="20" r="8" fill="none" />
-      </>
-    ),
+    cap: "Pharma · 05",
+    h: "Medical Devices",
+    p: "From diagnostic consumables to device-drug combinations. Documentation, sterility, and traceability assured.",
   },
 ];
 
 const NUTRA: Item[] = [
   {
-    cap: "Active · 01",
-    h: "Antioxidants & Carotenoids.",
-    p: "Lutein, zeaxanthin, astaxanthin, lycopene — for eye health, skin support, and anti-ageing formulations.",
-    svg: (
-      <>
-        <circle cx="20" cy="20" r="10" />
-        <path d="M20 10v20M10 20h20" />
-      </>
-    ),
+    cap: "Nutra · 01",
+    h: "Antioxidants & Carotenoids",
+    p: "Lutein, zeaxanthin, astaxanthin, and lycopene for eye health, skin support, and anti-ageing formulations.",
   },
   {
-    cap: "Active · 02",
-    h: "Vitamins & Minerals.",
-    p: "The full A-to-Zn — multivitamins, fortification, paediatric and prenatal nutrition.",
-    svg: (
-      <>
-        <rect x="8" y="8" width="24" height="24" rx="4" />
-        <path d="M14 20l4 4 8-10" />
-      </>
-    ),
+    cap: "Nutra · 02",
+    h: "Vitamins & Minerals",
+    p: "The full A-to-Zinc range for multivitamins, fortification, paediatric and prenatal nutrition.",
   },
   {
-    cap: "Active · 03",
-    h: "Amino Acids & Collagen.",
-    p: "Sports nutrition, beauty-from-within, recovery blends — peptide, hydrolysate and plant-derived grades.",
-    svg: (
-      <>
-        <path d="M6 20h28M20 6v28" />
-        <circle cx="20" cy="20" r="6" />
-      </>
-    ),
+    cap: "Nutra · 03",
+    h: "Amino Acids & Collagen",
+    p: "Sports nutrition, recovery, and skin-health blends. Peptide, hydrolysate, and plant-derived grades.",
   },
   {
-    cap: "Active · 04",
-    h: "Herbal Extracts.",
-    p: "Ayurvedic classics and modern botanical isolates — immunity, stress-response, women’s wellness.",
-    svg: <path d="M20 34c-8-2-12-10-8-18 4 4 8 6 12 4-2 6 0 12-4 14z" />,
+    cap: "Nutra · 04",
+    h: "Herbal Extracts",
+    p: "Ayurvedic classics and modern botanical isolates for immunity, stress-response, and women's wellness.",
   },
   {
-    cap: "Active · 05",
-    h: "Proteins, Fibres & Fatty Acids.",
-    p: "Plant-protein isolates, prebiotic fibres, omega-3 concentrates — the building blocks of functional nutrition.",
-    svg: (
-      <>
-        <path d="M6 26c6-6 12-6 18 0s12 0 10-6" />
-        <circle cx="24" cy="14" r="2" fill="#C8692A" />
-      </>
-    ),
+    cap: "Nutra · 05",
+    h: "Proteins, Fibres & Fatty Acids",
+    p: "Plant-protein isolates, prebiotic fibres, and omega-3 concentrates. The building blocks of functional nutrition.",
   },
   {
-    cap: "Active · 06",
-    h: "Pre, Pro & Postbiotics.",
-    p: "Strain-specific probiotics, prebiotic fibres, and postbiotic metabolites for gut & immunity support.",
-    svg: (
-      <>
-        <circle cx="14" cy="20" r="4" />
-        <circle cx="26" cy="20" r="4" />
-        <path d="M20 10v4M20 26v4" />
-      </>
-    ),
+    cap: "Nutra · 06",
+    h: "Pre, Pro & Postbiotics",
+    p: "Strain-specific probiotics, prebiotic fibres, and postbiotic metabolites for gut and immunity support.",
   },
   {
-    cap: "Excipient · 07",
-    h: "Saccharides & Sweeteners.",
-    p: "Natural sugar alternatives, polyols, mono-saccharide carriers for sugar-reduction & clean-label formulations.",
-    svg: (
-      <>
-        <path d="M10 10h20v20H10z" />
-        <path d="M10 20h20M20 10v20" />
-      </>
-    ),
+    cap: "Nutra · 07",
+    h: "Excipients",
+    p: "Binders, fillers, coatings, and release modifiers. Specified for your formulation, qualified by spec.",
   },
   {
-    cap: "Excipient · 08",
-    h: "Emulsifiers & Flavour.",
-    p: "Functional beverage and gummy excipients, natural flavour enhancers, and palatability systems.",
-    svg: <path d="M6 24c4-8 10-8 14 0s10 0 14-8" />,
+    cap: "Nutra · 08",
+    h: "Saccharides",
+    p: "Mono-saccharide and polysaccharide carriers for clean-label formulations and controlled-release systems.",
   },
   {
-    cap: "Excipient · 09",
-    h: "Custom Excipients.",
-    p: "Binders, fillers, coatings and release modifiers — specified for your formulation, not off-the-shelf generics.",
-    svg: (
-      <>
-        <circle cx="20" cy="20" r="14" />
-        <circle cx="20" cy="20" r="6" />
-      </>
-    ),
+    cap: "Nutra · 09",
+    h: "Emulsifiers",
+    p: "Functional beverage and gummy emulsifiers, palatability systems, and texture modifiers.",
+  },
+  {
+    cap: "Nutra · 10",
+    h: "Sweeteners & Flavour Enhancers",
+    p: "Natural sugar alternatives, polyols, and flavour systems for sugar-reduction and clean-label confectionery.",
   },
 ];
 
@@ -179,33 +98,20 @@ export default function SegmentsPage() {
     <>
       <header className="seg-page">
         <div className="shell">
-          <div className="hero__meta" style={{ marginBottom: 40 }}>
-            <div className="line" />
-            <div className="tag">№ 03 · Market Segments · Vol. I</div>
-            <div className="line" />
-          </div>
-
           <div className="seg-hero">
-            <h1>
-              Two segments.
-              <br />
-              <em>Many</em> lives.
-            </h1>
+            <div>
+              <span className="eyebrow">Market Segments</span>
+              <h1>
+                Two segments. <span className="hl">Many lives.</span>
+              </h1>
+            </div>
             <div>
               <p className="lead">
-                From prescription medicine to plant-derived actives, our
-                portfolio is deliberately two-handed — because a healthy India
-                needs both disease-care and wellness-care in the same supply
-                conversation.
+                A healthy India needs both disease-care and wellness-care
+                in the same supply conversation. We distribute across both
+                pharmaceutical and nutraceutical portfolios.
               </p>
-              <div
-                style={{
-                  marginTop: 24,
-                  display: "flex",
-                  gap: 16,
-                  flexWrap: "wrap",
-                }}
-              >
+              <div style={{ marginTop: 24, display: "flex", gap: 16, flexWrap: "wrap" }}>
                 <Link href="#pharma" className="btn btn--ghost">
                   Pharmaceutical →
                 </Link>
@@ -221,19 +127,18 @@ export default function SegmentsPage() {
       <section className="cat-block" id="pharma">
         <div className="shell">
           <div className="cat-head">
-            <div className="cat-head__num">№ 01 / Pharmaceutical</div>
-            <h2>
-              Pharmaceutical
-              <br />
-              <em>distribution.</em>
-            </h2>
+            <div>
+              <span className="eyebrow">Segment 01</span>
+              <h2>
+                Pharmaceutical <span className="hl">distribution.</span>
+              </h2>
+            </div>
             <p>
-              A comprehensive portfolio of prescription medicines,
-              over-the-counter (OTC) drugs, and specialty pharmaceuticals —
-              sourced from leading manufacturers worldwide, dispatched under
-              strict Good Distribution Practice. Our process preserves
-              integrity end-to-end and our logistics keep healthcare providers
-              stocked, so patient care never pauses.
+              At Vyom, we specialize in the distribution of high-quality
+              pharmaceutical products that meet stringent safety and
+              efficacy standards. Our commitment is to connect healthcare
+              providers with trusted medicines that improve patient
+              outcomes and support healthier communities.
             </p>
           </div>
 
@@ -241,34 +146,29 @@ export default function SegmentsPage() {
             {PHARMA.map((d) => (
               <article className="df" key={d.h}>
                 <div className="cap">{d.cap}</div>
-                <svg
-                  className="deco"
-                  viewBox="0 0 40 40"
-                  fill="none"
-                  stroke="#153626"
-                  strokeWidth="1.2"
-                >
-                  {d.svg}
-                </svg>
                 <h3>{d.h}</h3>
                 <p>{d.p}</p>
               </article>
             ))}
 
-            <article
-              className="df"
-              style={{ background: "var(--forest)", color: "var(--paper-soft)" }}
-            >
-              <div className="cap" style={{ color: "var(--amber)" }}>
+            <article className="df" style={{ background: "var(--ink)", color: "white" }}>
+              <div className="cap" style={{ color: "var(--accent-2)" }}>
                 Compliance
               </div>
-              <h3 style={{ color: "var(--paper-soft)" }}>GDP end-to-end.</h3>
-              <p style={{ color: "rgba(242,236,220,.7)" }}>
-                From principal dock to dispensary shelf — documented, audited,
-                defended.
+              <h3 style={{ color: "white" }}>GDP end to end.</h3>
+              <p style={{ color: "rgba(255,255,255,0.75)" }}>
+                Every shipment handled under Good Distribution Practice.
+                Documented, audited, defended.
               </p>
               <div style={{ marginTop: "auto", paddingTop: 20 }}>
-                <span className="mono" style={{ color: "var(--amber)" }}>
+                <span
+                  style={{
+                    fontSize: 12,
+                    fontWeight: 600,
+                    letterSpacing: "0.08em",
+                    color: "var(--accent-2)",
+                  }}
+                >
                   ◉ WHO-GMP Aligned
                 </span>
               </div>
@@ -278,13 +178,10 @@ export default function SegmentsPage() {
               <div className="cap">Act</div>
               <h3 style={{ marginTop: 12 }}>Need a specific SKU?</h3>
               <p style={{ marginBottom: 18 }}>
-                We maintain an active principal roster. Tell us what you need.
+                We maintain an active principal roster. Tell us what you
+                need.
               </p>
-              <Link
-                href="/contact#sample"
-                className="btn"
-                style={{ alignSelf: "flex-start" }}
-              >
+              <Link href="/contact#sample" className="btn" style={{ alignSelf: "flex-start" }}>
                 Request a sample <Arrow />
               </Link>
             </article>
@@ -292,27 +189,29 @@ export default function SegmentsPage() {
         </div>
       </section>
 
-      <section
-        className="cat-block"
-        id="nutra"
-        style={{ background: "var(--paper-soft)" }}
-      >
+      <PhotoBand
+        src="/images/band-research-lab.jpg"
+        alt="Modern pharmaceutical research laboratory"
+        eyebrow="Connected to Pharma & Nutra Innovation"
+        title={<>Direct access to R&amp;D decision-makers and formulation scientists.</>}
+        copy="Long-standing relationships with Heads of R&D, CSOs, and procurement leaders at top Indian pharma and emerging nutra players. We accelerate product development and market entry."
+      />
+
+      <section className="cat-block" id="nutra" style={{ background: "var(--bg-soft)" }}>
         <div className="shell">
           <div className="cat-head">
-            <div className="cat-head__num">
-              № 02 / Nutraceutical · Actives
+            <div>
+              <span className="eyebrow">Segment 02</span>
+              <h2>
+                Nutraceutical <span className="hl">actives</span> &amp; excipients.
+              </h2>
             </div>
-            <h2>
-              Nutraceutical
-              <br />
-              <em>actives</em> &amp; excipients.
-            </h2>
             <p>
-              An extensive, continuously curated range — vitamins, minerals,
-              dietary supplements, herbal extracts, functional ingredients,
-              and formulation excipients — sourced from reputable global
-              brands and quality-tested before they reach your formulation
-              team.
+              At Vyom, we are dedicated to delivering high-quality
+              nutraceutical products that promote wellness, vitality, and
+              preventive healthcare. Our mission is to bridge the gap
+              between innovative nutraceutical manufacturers and
+              consumers seeking natural, science-backed health solutions.
             </p>
           </div>
 
@@ -320,15 +219,6 @@ export default function SegmentsPage() {
             {NUTRA.map((a) => (
               <article className="ac" key={a.h}>
                 <div className="cap">{a.cap}</div>
-                <svg
-                  className="deco"
-                  viewBox="0 0 40 40"
-                  fill="none"
-                  stroke="#C8692A"
-                  strokeWidth="1.2"
-                >
-                  {a.svg}
-                </svg>
                 <h3>{a.h}</h3>
                 <p>{a.p}</p>
               </article>
@@ -337,8 +227,8 @@ export default function SegmentsPage() {
 
           <div
             style={{
-              marginTop: 36,
-              paddingTop: 20,
+              marginTop: 32,
+              paddingTop: 24,
               borderTop: "1px solid var(--rule)",
               display: "flex",
               flexWrap: "wrap",
@@ -347,8 +237,16 @@ export default function SegmentsPage() {
               alignItems: "center",
             }}
           >
-            <p className="mono" style={{ color: "var(--ink-soft)" }}>
-              Documentation, CoA, and samples available on request
+            <p
+              style={{
+                fontSize: 13,
+                color: "var(--ink-3)",
+                margin: 0,
+                fontWeight: 500,
+                letterSpacing: "0.04em",
+              }}
+            >
+              Documentation, CoA, and samples available on request.
             </p>
             <Link href="/contact#sample" className="btn btn--solid">
               Request a sample <Arrow />
@@ -360,14 +258,10 @@ export default function SegmentsPage() {
       <PartnerCTA
         title={
           <>
-            Something
-            <br />
-            specific in mind?
-            <br />
-            <em>Let&rsquo;s talk.</em>
+            Something specific in mind? <span className="hl">Let&rsquo;s talk.</span>
           </>
         }
-        copy="Tell us the molecule, the dosage form, or the active you’re building around — our principal desk works by the hour, not by the quarter."
+        copy="Tell us the molecule, the dosage form, or the active you are building around. Our principal desk works by the hour, not by the quarter."
         primaryLabel="Contact the desk"
         secondaryHref="/about#regs"
         secondaryLabel="Regulatory & Quality"

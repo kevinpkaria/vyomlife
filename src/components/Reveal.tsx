@@ -19,19 +19,35 @@ export default function Reveal({
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
+    const reveal = () => setInView(true);
+
+    if (typeof IntersectionObserver === "undefined") {
+      reveal();
+      return;
+    }
+
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
           if (e.isIntersecting) {
-            setInView(true);
+            reveal();
             io.unobserve(e.target);
           }
         });
       },
-      { threshold: 0, rootMargin: "0px 0px 800px 0px" }
+      { threshold: 0, rootMargin: "0px 0px 4000px 0px" }
     );
     io.observe(el);
-    return () => io.disconnect();
+
+    // Safety fallback: ensure content always becomes visible. Protects
+    // against very tall pages, automated screenshots, and IO edge cases.
+    const fallback = window.setTimeout(reveal, 350);
+
+    return () => {
+      io.disconnect();
+      window.clearTimeout(fallback);
+    };
   }, []);
 
   const Component = Tag as React.ElementType;

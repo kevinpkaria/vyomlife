@@ -1,15 +1,14 @@
 import Link from "next/link";
-import Arrow from "./Arrow";
 
-const ROWS = [
+const ROWS: [string, string, string, string][] = [
   ["01", "Antioxidants & Carotenoids", "Actives", "Eye health, skin, anti-ageing formulations"],
   ["02", "Vitamins & Minerals", "Actives", "Multivitamins, fortification, paediatric nutrition"],
-  ["03", "Amino Acids & Collagen", "Actives", "Sports nutrition, beauty-from-within, recovery"],
+  ["03", "Amino Acids & Collagen", "Actives", "Sports nutrition, skin health, recovery blends"],
   ["04", "Herbal Extracts", "Actives", "Ayurveda, immunity, stress-response blends"],
   ["05", "Proteins, Fibres, Fatty Acids", "Actives", "Plant-protein, gut health, omega-3 formulations"],
   ["06", "Pre, Pro & Postbiotics", "Actives", "Digestive health, infant & women’s wellness"],
   ["07", "Saccharides & Sweeteners", "Excipients", "Sugar-reduction, clean-label confectionery"],
-  ["08", "Emulsifiers & Flavour Enhancers", "Excipients", "Functional beverages, gummies, chewables"],
+  ["08", "Emulsifiers & Flavour Systems", "Excipients", "Functional beverages, gummies, chewables"],
 ];
 
 export default function Compendium() {
@@ -18,26 +17,14 @@ export default function Compendium() {
       <div className="shell">
         <div className="compendium__head">
           <div>
-            <div className="eyebrow" style={{ color: "var(--amber)" }}>
-              <span
-                style={{
-                  background: "var(--amber)",
-                  width: 22,
-                  height: 1,
-                  display: "inline-block",
-                }}
-              />
-              § 04 — Compendium · Nutraceutical Actives
-            </div>
-            <h2 className="compendium__title" style={{ marginTop: 22 }}>
-              A living
-              <br />
-              ingredient <em>compendium.</em>
+            <span className="eyebrow">Ingredient Compendium</span>
+            <h2 className="compendium__title">
+              A living portfolio of <span className="hl">specialty ingredients.</span>
             </h2>
           </div>
           <div className="compendium__meta">
-            Vyomlife Dispensary · Vol. I<br />
-            Updated Q2, 2026
+            Continuously curated &middot; CoA on request<br />
+            Updated quarterly
           </div>
         </div>
 
@@ -47,7 +34,7 @@ export default function Compendium() {
             <div>Ingredient family</div>
             <div>Category</div>
             <div>Typical application</div>
-            <div>&nbsp;</div>
+            <div></div>
           </div>
           {ROWS.map(([n, name, cat, use]) => (
             <div className="row" key={n}>
@@ -62,7 +49,7 @@ export default function Compendium() {
 
         <div
           style={{
-            marginTop: 48,
+            marginTop: 36,
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
@@ -70,24 +57,11 @@ export default function Compendium() {
             flexWrap: "wrap",
           }}
         >
-          <p
-            style={{
-              color: "rgba(242,236,220,.65)",
-              fontFamily: "var(--ff-mono)",
-              fontSize: 12,
-              letterSpacing: "0.14em",
-              textTransform: "uppercase",
-              margin: 0,
-            }}
-          >
-            All ingredients handled under GDP — documentation on request.
+          <p style={{ color: "var(--ink-3)", fontSize: 14, margin: 0 }}>
+            All ingredients distributed under GDP. Full documentation available on request.
           </p>
-          <Link
-            href="/segments#actives"
-            className="btn"
-            style={{ borderColor: "var(--amber)", color: "var(--amber)" }}
-          >
-            See full compendium <Arrow />
+          <Link href="/segments#actives" className="btn btn--ghost">
+            See full portfolio →
           </Link>
         </div>
       </div>
