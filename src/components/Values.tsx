@@ -69,7 +69,7 @@ const VALUES = [
   {
     icon: "responsibility",
     t: "Responsibility",
-    c: "We take seriously our role in promoting health and well-being, adhering to ethical practices and sustainability wherever possible.",
+    c: "We are committed to advancing health and well-being through ethical practices, responsible operations, and a strong focus on sustainability.",
   },
 ];
 

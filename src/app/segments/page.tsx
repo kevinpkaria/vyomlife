@@ -7,91 +7,140 @@ import PhotoBand from "@/components/PhotoBand";
 export const metadata: Metadata = {
   title: "Market Segments · Vyom Pharmaceutical & Nutraceutical",
   description:
-    "Vyom's pharmaceutical and nutraceutical product portfolio. Solid orals, liquid orals, topicals, injectables, medical devices, vitamins, minerals, herbal extracts, and more.",
+    "Vyom's pharmaceutical and nutraceutical distribution portfolio. APIs, excipients, medical devices, and nutraceutical actives sourced from globally trusted manufacturing partners.",
 };
 
-type Item = { cap: string; h: string; p: string };
+type SubSegment = {
+  cap: string;
+  title: string;
+  tagline: string;
+  lead: string;
+  capsHeading: string;
+  caps: string[];
+  closeHeading: string;
+  close: string;
+};
 
-const PHARMA: Item[] = [
+const PHARMA: SubSegment[] = [
   {
     cap: "Pharma · 01",
-    h: "Solid Orals",
-    p: "Tablets, capsules, caplets, lozenges, and chewables. Temperature-controlled where required, serialised where mandated.",
+    title: "Active Pharmaceutical Ingredients",
+    tagline: "Reliable API distribution for pharmaceutical excellence.",
+    lead:
+      "We specialize in distributing high-quality Active Pharmaceutical Ingredients (APIs) sourced from globally trusted manufacturing partners. Our strong sourcing network and supply chain capabilities enable us to provide pharmaceutical companies with consistent, compliant, and reliable API solutions.",
+    capsHeading: "Our capabilities",
+    caps: [
+      "Wide range of pharmaceutical APIs",
+      "Reliable global sourcing network",
+      "Regulatory and documentation support",
+      "Consistent quality and supply assurance",
+      "Efficient logistics and distribution management",
+    ],
+    closeHeading: "Our commitment",
+    close:
+      "We focus on building long-term partnerships by ensuring uninterrupted supply, transparency, and technical reliability for pharmaceutical manufacturers worldwide.",
   },
   {
     cap: "Pharma · 02",
-    h: "Liquid Orals",
-    p: "Syrups, suspensions, solutions, and drops. Light, moisture, and thermal conditions managed across transport.",
+    title: "Excipients",
+    tagline: "Innovative excipient solutions for better formulations.",
+    lead:
+      "Excipients are essential to the performance, stability, and effectiveness of pharmaceutical products. We provide a broad portfolio of excipients that support advanced formulation development and manufacturing efficiency across multiple dosage forms.",
+    capsHeading: "Our portfolio includes",
+    caps: [
+      "Functional and specialty excipients",
+      "Direct compression excipients",
+      "Solubility and bioavailability enhancement solutions",
+      "Stabilizers, binders, fillers, and coating systems",
+      "Solutions for tablets, capsules, liquids, and nutraceuticals",
+    ],
+    closeHeading: "Innovation through functionality",
+    close:
+      "By combining technical knowledge with reliable distribution capabilities, we help customers achieve optimized formulations and improved manufacturing performance.",
   },
   {
     cap: "Pharma · 03",
-    h: "Topicals",
-    p: "Creams, ointments, gels, lotions, and transdermal systems for dermatology, analgesia, and OTC categories.",
-  },
-  {
-    cap: "Pharma · 04",
-    h: "Injectables",
-    p: "Ampoules, vials, and pre-filled syringes. Handled under validated cold-chain protocols with serialised tracking.",
-  },
-  {
-    cap: "Pharma · 05",
-    h: "Medical Devices",
-    p: "From diagnostic consumables to device-drug combinations. Documentation, sterility, and traceability assured.",
+    title: "Medical Devices",
+    tagline: "Supporting healthcare with trusted medical device distribution.",
+    lead:
+      "We provide dependable distribution solutions for medical devices that support healthcare professionals, institutions, and patients with quality-driven products and services. Our approach focuses on accessibility, compliance, and operational efficiency.",
+    capsHeading: "What we offer",
+    caps: [
+      "Distribution of quality-focused medical devices",
+      "Strong sourcing and supply chain capabilities",
+      "Regulatory and compliance-oriented operations",
+      "Reliable inventory and logistics management",
+      "Customer-focused service and support",
+    ],
+    closeHeading: "Healthcare-focused approach",
+    close:
+      "We are committed to delivering innovative medical solutions that improve healthcare accessibility, operational reliability, and patient care standards.",
   },
 ];
 
-const NUTRA: Item[] = [
+const NUTRA: SubSegment[] = [
   {
     cap: "Nutra · 01",
-    h: "Antioxidants & Carotenoids",
-    p: "Lutein, zeaxanthin, astaxanthin, and lycopene for eye health, skin support, and anti-ageing formulations.",
+    title: "Excipients",
+    tagline: "Functional excipients for advanced nutraceutical formulations.",
+    lead:
+      "Excipients play a vital role in improving the stability, performance, manufacturability, and consumer experience of nutraceutical products. From tablets and capsules to gummies, powders, and oral strips, our excipient solutions help manufacturers achieve better product consistency and formulation efficiency.",
+    capsHeading: "Our excipient solutions include",
+    caps: [
+      "Functional and specialty excipients",
+      "Direct compression solutions",
+      "Binders, fillers, disintegrants, and coating systems",
+      "Taste masking and stability enhancement solutions",
+      "Solubility and bioavailability enhancement technologies",
+    ],
+    closeHeading: "Supporting better formulations",
+    close:
+      "With strong technical understanding and reliable distribution capabilities, we help nutraceutical companies improve product performance, processing efficiency, and consumer acceptance.",
   },
   {
     cap: "Nutra · 02",
-    h: "Vitamins & Minerals",
-    p: "The full A-to-Zinc range for multivitamins, fortification, paediatric and prenatal nutrition.",
-  },
-  {
-    cap: "Nutra · 03",
-    h: "Amino Acids & Collagen",
-    p: "Sports nutrition, recovery, and skin-health blends. Peptide, hydrolysate, and plant-derived grades.",
-  },
-  {
-    cap: "Nutra · 04",
-    h: "Herbal Extracts",
-    p: "Ayurvedic classics and modern botanical isolates for immunity, stress-response, and women's wellness.",
-  },
-  {
-    cap: "Nutra · 05",
-    h: "Proteins, Fibres & Fatty Acids",
-    p: "Plant-protein isolates, prebiotic fibres, and omega-3 concentrates. The building blocks of functional nutrition.",
-  },
-  {
-    cap: "Nutra · 06",
-    h: "Pre, Pro & Postbiotics",
-    p: "Strain-specific probiotics, prebiotic fibres, and postbiotic metabolites for gut and immunity support.",
-  },
-  {
-    cap: "Nutra · 07",
-    h: "Excipients",
-    p: "Binders, fillers, coatings, and release modifiers. Specified for your formulation, qualified by spec.",
-  },
-  {
-    cap: "Nutra · 08",
-    h: "Saccharides",
-    p: "Mono-saccharide and polysaccharide carriers for clean-label formulations and controlled-release systems.",
-  },
-  {
-    cap: "Nutra · 09",
-    h: "Emulsifiers",
-    p: "Functional beverage and gummy emulsifiers, palatability systems, and texture modifiers.",
-  },
-  {
-    cap: "Nutra · 10",
-    h: "Sweeteners & Flavour Enhancers",
-    p: "Natural sugar alternatives, polyols, and flavour systems for sugar-reduction and clean-label confectionery.",
+    title: "Actives",
+    tagline: "High-quality active ingredients for wellness innovation.",
+    lead:
+      "We provide a diverse portfolio of nutraceutical active ingredients sourced from trusted global partners. Our active ingredient solutions support health-focused formulations across wellness, immunity, sports nutrition, beauty nutrition, cognitive health, and preventive healthcare segments.",
+    capsHeading: "Our active ingredient portfolio includes",
+    caps: [
+      "Vitamins and minerals",
+      "Herbal extracts and botanical ingredients",
+      "Amino acids and proteins",
+      "Probiotics and specialty nutraceutical ingredients",
+      "Antioxidants and wellness-focused actives",
+    ],
+    closeHeading: "Innovation through quality",
+    close:
+      "We work closely with customers to provide innovative active ingredient solutions that support product differentiation, formulation efficiency, and evolving market trends in the nutraceutical industry.",
   },
 ];
+
+function SubSegmentBlock({ s }: { s: SubSegment }) {
+  return (
+    <article className="subseg">
+      <div className="subseg__intro">
+        <div className="cap">{s.cap}</div>
+        <h3 className="subseg__h">{s.title}</h3>
+        <p className="subseg__tag">{s.tagline}</p>
+        <p className="subseg__lead">{s.lead}</p>
+      </div>
+      <div className="subseg__body">
+        <div className="kicker">{s.capsHeading}</div>
+        <ul className="subseg__caps">
+          {s.caps.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ul>
+        <div className="subseg__close">
+          <span className="eyebrow">{s.closeHeading}</span>
+          <p>{s.close}</p>
+        </div>
+      </div>
+    </article>
+  );
+}
 
 export default function SegmentsPage() {
   return (
@@ -102,21 +151,22 @@ export default function SegmentsPage() {
             <div>
               <span className="eyebrow">Market Segments</span>
               <h1>
-                Two segments. <span className="hl">Many lives.</span>
+                Two segments. <span className="hl">One promise.</span>
               </h1>
             </div>
             <div>
               <p className="lead">
-                A healthy India needs both disease-care and wellness-care
-                in the same supply conversation. We distribute across both
-                pharmaceutical and nutraceutical portfolios.
+                A healthy India needs both disease-care and wellness-care in
+                the same supply conversation. We distribute across both
+                pharmaceutical and nutraceutical portfolios&mdash;driven by
+                quality, compliance, and customer-focused service.
               </p>
               <div style={{ marginTop: 24, display: "flex", gap: 16, flexWrap: "wrap" }}>
                 <Link href="#pharma" className="btn btn--ghost">
-                  Pharmaceutical →
+                  Pharmaceutical &rarr;
                 </Link>
                 <Link href="#nutra" className="btn btn--ghost">
-                  Nutraceutical →
+                  Nutraceutical &rarr;
                 </Link>
               </div>
             </div>
@@ -132,59 +182,32 @@ export default function SegmentsPage() {
               <h2>
                 Pharmaceutical <span className="hl">distribution.</span>
               </h2>
+              <p className="cat-head__tag">Delivering solutions with reliability and innovation.</p>
             </div>
             <p>
-              At Vyom, we specialize in the distribution of high-quality
-              pharmaceutical products that meet stringent safety and
-              efficacy standards. Our commitment is to connect healthcare
-              providers with trusted medicines that improve patient
-              outcomes and support healthier communities.
+              We are a trusted pharmaceutical distribution company committed
+              to connecting healthcare innovation with market accessibility.
+              With expertise across APIs, excipients, and medical devices, we
+              help pharmaceutical and healthcare companies access high-quality
+              products through an efficient and dependable supply network.
             </p>
           </div>
 
-          <div className="doseforms">
-            {PHARMA.map((d) => (
-              <article className="df" key={d.h}>
-                <div className="cap">{d.cap}</div>
-                <h3>{d.h}</h3>
-                <p>{d.p}</p>
-              </article>
+          <div className="subseg-list">
+            {PHARMA.map((s) => (
+              <SubSegmentBlock s={s} key={s.title} />
             ))}
+          </div>
 
-            <article className="df" style={{ background: "var(--ink)", color: "white" }}>
-              <div className="cap" style={{ color: "var(--accent-2)" }}>
-                Compliance
-              </div>
-              <h3 style={{ color: "white" }}>GDP end to end.</h3>
-              <p style={{ color: "rgba(255,255,255,0.75)" }}>
-                Every shipment handled under Good Distribution Practice.
-                Documented, audited, defended.
-              </p>
-              <div style={{ marginTop: "auto", paddingTop: 20 }}>
-                <span
-                  style={{
-                    fontSize: 12,
-                    fontWeight: 600,
-                    letterSpacing: "0.08em",
-                    color: "var(--accent-2)",
-                  }}
-                >
-                  ◉ WHO-GMP Aligned
-                </span>
-              </div>
-            </article>
-
-            <article className="df" style={{ justifyContent: "center" }}>
-              <div className="cap">Act</div>
-              <h3 style={{ marginTop: 12 }}>Need a specific SKU?</h3>
-              <p style={{ marginBottom: 18 }}>
-                We maintain an active principal roster. Tell us what you
-                need.
-              </p>
-              <Link href="/contact#sample" className="btn" style={{ alignSelf: "flex-start" }}>
-                Request a sample <Arrow />
-              </Link>
-            </article>
+          <div className="subseg__footer">
+            <p>
+              Documentation, CoA, and samples available on request. We support
+              the pharmaceutical industry&rsquo;s evolving needs with solutions
+              that enhance efficiency, consistency, and healthcare outcomes.
+            </p>
+            <Link href="/contact#sample" className="btn btn--solid">
+              Request a sample <Arrow />
+            </Link>
           </div>
         </div>
       </section>
@@ -203,50 +226,31 @@ export default function SegmentsPage() {
             <div>
               <span className="eyebrow">Segment 02</span>
               <h2>
-                Nutraceutical <span className="hl">actives</span> &amp; excipients.
+                Nutraceutical <span className="hl">distribution.</span>
               </h2>
+              <p className="cat-head__tag">Empowering wellness through quality and innovation.</p>
             </div>
             <p>
-              At Vyom, we are dedicated to delivering high-quality
-              nutraceutical products that promote wellness, vitality, and
-              preventive healthcare. Our mission is to bridge the gap
-              between innovative nutraceutical manufacturers and
-              consumers seeking natural, science-backed health solutions.
+              We are committed to delivering innovative nutraceutical
+              solutions through a strong and reliable distribution network.
+              With expertise in nutraceutical excipients and active
+              ingredients, we support manufacturers in developing high-quality
+              wellness products that meet evolving consumer and industry
+              demands.
             </p>
           </div>
 
-          <div className="actives" id="actives">
-            {NUTRA.map((a) => (
-              <article className="ac" key={a.h}>
-                <div className="cap">{a.cap}</div>
-                <h3>{a.h}</h3>
-                <p>{a.p}</p>
-              </article>
+          <div className="subseg-list">
+            {NUTRA.map((s) => (
+              <SubSegmentBlock s={s} key={s.title} />
             ))}
           </div>
 
-          <div
-            style={{
-              marginTop: 32,
-              paddingTop: 24,
-              borderTop: "1px solid var(--rule)",
-              display: "flex",
-              flexWrap: "wrap",
-              gap: 16,
-              justifyContent: "space-between",
-              alignItems: "center",
-            }}
-          >
-            <p
-              style={{
-                fontSize: 13,
-                color: "var(--ink-3)",
-                margin: 0,
-                fontWeight: 500,
-                letterSpacing: "0.04em",
-              }}
-            >
-              Documentation, CoA, and samples available on request.
+          <div className="subseg__footer">
+            <p>
+              Trusted sourcing, consistent quality, regulatory support, and
+              efficient supply chain solutions that help brands create
+              effective, market-ready nutraceutical formulations.
             </p>
             <Link href="/contact#sample" className="btn btn--solid">
               Request a sample <Arrow />

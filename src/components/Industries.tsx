@@ -1,64 +1,64 @@
 import Link from "next/link";
 
-const INDUSTRIES = [
+const INGREDIENTS = [
   {
     n: "01",
-    t: "Innovator Pharma",
-    c: "APIs, advanced excipients, and specialty intermediates for new-molecule and branded portfolios.",
+    t: "Active Pharmaceutical Ingredients",
+    c: "A globally sourced API portfolio for innovator and generic formulators. Reliable supply, regulatory documentation, and consistent quality at the heart of every dosage form.",
     img: "/images/ind-innovator-pharma.jpg",
     href: "/segments#pharma",
   },
   {
     n: "02",
-    t: "Generics & OTC",
-    c: "Reliable, quality-tested ingredients distributed at scale for established formulators.",
+    t: "Pharmaceutical Excipients",
+    c: "Functional and specialty excipients for tablets, capsules, liquids, and topicals. Binders, fillers, coatings, and bioavailability enhancement systems.",
     img: "/images/ind-generics-otc.jpg",
     href: "/segments#pharma",
   },
   {
     n: "03",
-    t: "BioPharma",
-    c: "Cold-chain handling for biologics, peptides, and temperature-sensitive APIs and probiotics.",
-    img: "/images/ind-biopharma.jpg",
-    href: "/segments#pharma",
-  },
-  {
-    n: "04",
     t: "Medical Devices",
-    c: "Diagnostic consumables and device-drug combinations with full sterility and traceability.",
+    c: "Quality-driven medical devices for healthcare providers and institutions. Sterility, traceability, and documentation built into every shipment.",
     img: "/images/ind-medical-devices.jpg",
     href: "/segments#pharma",
   },
   {
-    n: "05",
-    t: "Nutraceuticals",
-    c: "Vitamins, herbals, peptides, probiotics, and sweeteners. The building blocks of preventive health.",
+    n: "04",
+    t: "Nutraceutical Excipients",
+    c: "Direct-compression systems, binders, taste-masking, and stability solutions for tablets, capsules, gummies, powders, and oral strips.",
     img: "/images/ind-nutraceuticals.jpg",
+    href: "/segments#nutra",
+  },
+  {
+    n: "05",
+    t: "Nutraceutical Actives",
+    c: "Vitamins, minerals, botanicals, amino acids, probiotics, and antioxidants for wellness, immunity, sports nutrition, and preventive healthcare.",
+    img: "/images/ind-biopharma.jpg",
     href: "/segments#nutra",
   },
 ];
 
 export default function Industries() {
   return (
-    <section className="section" aria-label="Industries we serve">
+    <section className="section" id="ingredients" aria-label="Expert ingredients">
       <div className="shell">
         <div className="section__head">
           <div>
-            <span className="eyebrow">Industries we serve</span>
+            <span className="eyebrow">Expert Ingredients</span>
             <h2 className="section__title">
-              Connected to the core of <span className="hl">pharma &amp; nutra innovation.</span>
+              A portfolio engineered for the <span className="hl">science of formulation.</span>
             </h2>
           </div>
           <p className="section__intro">
-            Long-standing relationships with Heads of R&amp;D, formulation
-            scientists, and procurement leaders across India&rsquo;s leading
-            pharma and emerging nutra players. A technically focused sales
-            team that speaks the language of the lab.
+            From APIs and pharmaceutical excipients to nutraceutical actives,
+            Vyom delivers high-quality ingredients sourced from globally
+            trusted manufacturing partners&mdash;backed by documentation,
+            compliance, and a supply chain built for reliability.
           </p>
         </div>
 
         <div className="industries">
-          {INDUSTRIES.map((i) => (
+          {INGREDIENTS.map((i) => (
             <Link key={i.n} href={i.href} className="industry">
               <img src={i.img} alt={i.t} />
               <div className="industry__body">

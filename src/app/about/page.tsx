@@ -18,12 +18,12 @@ const WHY = [
   {
     cap: "02",
     h: "Reliable & Timely Delivery",
-    p: "We pride ourselves on our efficient supply chain and logistics network, ensuring your products reach you safely and on time, every time.",
+    p: "Our streamlined supply chain and efficient logistics network ensure your products are delivered safely, reliably, and on time—every time.",
   },
   {
     cap: "03",
     h: "Comprehensive Product Portfolio",
-    p: "From essential medicines to cutting-edge nutraceuticals, our extensive range caters to diverse healthcare needs, giving you a one-stop solution for all your distribution requirements.",
+    p: "From pharmaceuticals to nutraceutical innovations, our wide-ranging portfolio is crafted to meet dynamic healthcare demands—bringing together quality, reliability, and complete distribution solutions under one trusted network.",
   },
   {
     cap: "04",
@@ -150,17 +150,17 @@ export default function AboutPage() {
                 market.
               </p>
               <p>
-                Driven by a passion for improving lives, we uphold the
-                highest standards of compliance, transparency, and
-                customer service. Our expert team works tirelessly to
-                build lasting partnerships with principals and clients,
-                fostering trust and mutual growth.
+                Driven by a passion for delivering high-quality specialty
+                ingredients, we uphold the highest standards of compliance,
+                transparency, and customer service. Our expert team works
+                tirelessly to build lasting partnerships with principals and
+                clients, fostering trust and mutual growth.
               </p>
               <p>
-                We believe that access to quality health products is a
-                fundamental right. Through our efficient distribution
-                network and knowledge-driven approach, we aim to
-                contribute to a healthier society, one product at a time.
+                We believe that access to quality ingredients is a fundamental
+                right. Through our efficient distribution network and
+                knowledge-driven approach, we aim to contribute to a healthier
+                society, one product at a time.
               </p>
             </div>
           </div>
@@ -322,7 +322,7 @@ export default function AboutPage() {
             Let&rsquo;s build the future of <span className="hl">health</span> together.
           </>
         }
-        copy="If you are a global manufacturer looking for an India distribution partner, or a domestic brand looking for quality ingredients, we would like to hear from you."
+        copy="Empowering health through science, scale, and strategic partnerships. If you are a global manufacturer looking for an India distribution partner, or a domestic brand looking for quality ingredients, we would like to hear from you."
         secondaryHref="/segments"
         secondaryLabel="Market segments"
       />

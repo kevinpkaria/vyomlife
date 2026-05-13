@@ -13,10 +13,11 @@ export default function SegmentsCards() {
             </h2>
           </div>
           <p className="section__intro">
-            We connect global manufacturers with India&rsquo;s pharmaceutical
-            and nutraceutical formulators across two business segments.
+            Vyom connects global manufacturers with India&rsquo;s
+            pharmaceutical and nutraceutical industry through a knowledge-driven
+            distribution network.
             {" "}
-            <Link href="/segments">See market segments →</Link>
+            <Link href="/segments">See market segments &rarr;</Link>
           </p>
         </div>
 
@@ -32,17 +33,15 @@ export default function SegmentsCards() {
             <div className="segment__body">
               <h3 className="segment__title">Pharmaceutical</h3>
               <p className="segment__copy">
-                Prescription medicines, over the counter (OTC) drugs, and
-                specialty pharmaceuticals sourced from leading manufacturers
-                worldwide. Distributed under strict Good Distribution
-                Practices.
+                Delivering solutions with reliability and innovation. Connecting
+                healthcare innovation with market accessibility through a
+                dependable supply network built for quality, compliance, and
+                customer-focused service.
               </p>
               <ul className="segment__list">
-                <li>Solid Orals <span>01</span></li>
-                <li>Liquid Orals <span>02</span></li>
-                <li>Topicals <span>03</span></li>
-                <li>Injectables <span>04</span></li>
-                <li>Medical Devices <span>05</span></li>
+                <li>APIs <span>01</span></li>
+                <li>Excipients <span>02</span></li>
+                <li>Medical Devices <span>03</span></li>
               </ul>
             </div>
             <div className="segment__foot">
@@ -61,16 +60,14 @@ export default function SegmentsCards() {
             <div className="segment__body">
               <h3 className="segment__title">Nutraceutical</h3>
               <p className="segment__copy">
-                Vitamins, minerals, dietary supplements, herbal extracts,
-                functional foods, and other wellness products sourced from
-                reputable global brands. Quality-tested before they reach
-                your formulation team.
+                Empowering wellness through quality and innovation. Trusted
+                sourcing, consistent quality, regulatory support, and efficient
+                supply chain solutions that help brands create effective,
+                market-ready nutraceutical formulations.
               </p>
               <ul className="segment__list">
-                <li>Vitamins &amp; Minerals <span>01</span></li>
-                <li>Herbal Extracts <span>02</span></li>
-                <li>Pre, Pro &amp; Postbiotics <span>03</span></li>
-                <li>Excipients <span>04</span></li>
+                <li>Excipients <span>01</span></li>
+                <li>Actives <span>02</span></li>
               </ul>
             </div>
             <div className="segment__foot">
