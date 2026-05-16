@@ -26,25 +26,23 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <h5>Company</h5>
-            <Link href="/">Home</Link>
-            <Link href="/about">About</Link>
-            <Link href="/about#purpose">Our Purpose</Link>
-            <Link href="/about#values">Our Values</Link>
-            <Link href="/contact">Contact</Link>
+            <h5>About</h5>
+            <Link href="/who-we-are">Who We Are</Link>
+            <Link href="/our-values">Our Values</Link>
+            <Link href="/why-choose-us">Why Choose Us</Link>
+            <Link href="/regulatory-quality">Regulatory &amp; Quality</Link>
+            <Link href="/supply-chain">Supply Chain</Link>
           </div>
           <div>
-            <h5>Capabilities</h5>
-            <Link href="/segments">Market Segments</Link>
-            <Link href="/segments#pharma">Pharmaceutical</Link>
-            <Link href="/segments#nutra">Nutraceutical</Link>
-            <Link href="/about#regs">Regulatory &amp; Quality</Link>
-            <Link href="/about#supply">Supply Chain</Link>
+            <h5>Market Segments</h5>
+            <Link href="/pharmaceutical">Pharmaceutical</Link>
+            <Link href="/nutraceutical">Nutraceutical</Link>
           </div>
           <div>
             <h5>Reach</h5>
+            <Link href="/">Home</Link>
+            <Link href="/contact">Contact</Link>
             <a href="mailto:info@vyomlife.com">info@vyomlife.com</a>
-            <a href="mailto:principals@vyomlife.com">principals@vyomlife.com</a>
             <a href="tel:+912200000000">+91 22 0000 0000</a>
             <a href="#">LinkedIn ↗</a>
           </div>
@@ -52,7 +50,6 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <div>© 2026 Vyomlife Healthcare Pvt. Ltd. All rights reserved.</div>
-          <div>GDP &middot; GMP &middot; WHO-GMP &middot; ISO 9001:2015 &middot; FSSAI</div>
         </div>
       </div>
     </footer>

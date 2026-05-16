@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const INGREDIENTS = [
   {
     n: "01",
@@ -52,21 +50,21 @@ export default function Industries() {
           <p className="section__intro">
             From APIs and pharmaceutical excipients to nutraceutical actives,
             Vyom delivers high-quality ingredients sourced from globally
-            trusted manufacturing partners&mdash;backed by documentation,
+            trusted manufacturing partners and backed by documentation,
             compliance, and a supply chain built for reliability.
           </p>
         </div>
 
         <div className="industries">
           {INGREDIENTS.map((i) => (
-            <Link key={i.n} href={i.href} className="industry">
+            <div key={i.n} className="industry">
               <img src={i.img} alt={i.t} />
               <div className="industry__body">
                 <div className="industry__num">№ {i.n}</div>
                 <h3 className="industry__t">{i.t}</h3>
                 <p className="industry__c">{i.c}</p>
               </div>
-            </Link>
+            </div>
           ))}
         </div>
       </div>

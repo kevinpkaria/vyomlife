@@ -1,6 +1,3 @@
-import Link from "next/link";
-import Arrow from "./Arrow";
-
 export default function SegmentsCards() {
   return (
     <section className="section" id="segments">
@@ -16,17 +13,15 @@ export default function SegmentsCards() {
             Vyom connects global manufacturers with India&rsquo;s
             pharmaceutical and nutraceutical industry through a knowledge-driven
             distribution network.
-            {" "}
-            <Link href="/segments">See market segments &rarr;</Link>
           </p>
         </div>
 
         <div className="segments">
-          <Link href="/segments#pharma" className="segment" aria-label="Pharmaceutical distribution">
+          <div className="segment" aria-label="Pharmaceutical distribution">
             <div className="segment__media">
               <span className="tag">Segment 01</span>
               <img
-                src="/images/seg-pharma.jpg"
+                src="/images/seg-pharma.png"
                 alt="Pharmaceutical capsules and tablets"
               />
             </div>
@@ -44,16 +39,13 @@ export default function SegmentsCards() {
                 <li>Medical Devices <span>03</span></li>
               </ul>
             </div>
-            <div className="segment__foot">
-              <span className="segment__cta">Explore segment <span className="ar"><Arrow /></span></span>
-            </div>
-          </Link>
+          </div>
 
-          <Link href="/segments#nutra" className="segment" aria-label="Nutraceutical distribution">
+          <div className="segment" aria-label="Nutraceutical distribution">
             <div className="segment__media">
               <span className="tag">Segment 02</span>
               <img
-                src="/images/seg-nutra.jpg"
+                src="/images/seg-nutra.png"
                 alt="Nutraceutical supplement capsules"
               />
             </div>
@@ -70,10 +62,7 @@ export default function SegmentsCards() {
                 <li>Actives <span>02</span></li>
               </ul>
             </div>
-            <div className="segment__foot">
-              <span className="segment__cta">Explore segment <span className="ar"><Arrow /></span></span>
-            </div>
-          </Link>
+          </div>
         </div>
       </div>
     </section>

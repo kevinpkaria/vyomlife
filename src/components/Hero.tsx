@@ -45,13 +45,6 @@ const SLIDES: Slide[] = [
   },
 ];
 
-const STATS = [
-  { n: <>Pan&#8209;India</>, l: "Distribution Network" },
-  { n: <>GDP <em>·</em> GMP</>, l: "Compliance Standards" },
-  { n: <>24/7</>, l: "Cold-Chain Monitoring" },
-  { n: <>100%</>, l: "Documentation Support" },
-];
-
 const ROTATE_MS = 6500;
 
 export default function Hero() {
@@ -67,7 +60,7 @@ export default function Hero() {
   }, [paused]);
 
   return (
-    <header className="hero hero--cinema" aria-label="Vyom — pharma and nutra distribution">
+    <header className="hero hero--cinema" aria-label="Vyom pharma and nutra distribution">
       <div
         className="hero__stage"
         onMouseEnter={() => setPaused(true)}
@@ -125,17 +118,6 @@ export default function Hero() {
               </button>
             ))}
           </div>
-        </div>
-      </div>
-
-      <div className="shell">
-        <div className="hero__stats">
-          {STATS.map((s, i) => (
-            <div className="stat" key={i}>
-              <div className="stat__n">{s.n}</div>
-              <div className="stat__l">{s.l}</div>
-            </div>
-          ))}
         </div>
       </div>
     </header>
