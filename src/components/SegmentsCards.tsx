@@ -32,11 +32,6 @@ export default function SegmentsCards() {
                 dependable supply network built for quality, compliance, and
                 customer-focused service.
               </p>
-              <ul className="segment__list">
-                <li>APIs <span>01</span></li>
-                <li>Excipients <span>02</span></li>
-                <li>Medical Devices <span>03</span></li>
-              </ul>
             </div>
           </div>
 
@@ -55,10 +50,6 @@ export default function SegmentsCards() {
                 supply chain solutions that help brands create effective,
                 market-ready nutraceutical formulations.
               </p>
-              <ul className="segment__list">
-                <li>Excipients <span>01</span></li>
-                <li>Actives <span>02</span></li>
-              </ul>
             </div>
           </div>
         </div>

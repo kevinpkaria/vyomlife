@@ -11,9 +11,10 @@ const OUT = new URL("../public/images/gen/", import.meta.url);
 fs.mkdirSync(OUT, { recursive: true });
 
 const STYLE =
-  "Photorealistic, warm and optimistic corporate life-sciences photography in the style of Barentz/IMCD ingredient distributors. " +
-  "Bright natural lighting, soft shallow depth of field, clean modern environments, hopeful and human, " +
-  "subtle indigo and lime-green accents in the scene, professional but approachable. No text, no logos, no watermarks.";
+  "Ultra-realistic DSLR photograph, shot on a 50mm prime lens, true-to-life skin tones and textures, " +
+  "natural daylight, authentic candid corporate life-sciences photography in the style of Barentz/IMCD ingredient distributors. " +
+  "Real people, realistic depth of field and bokeh, photojournalistic, not illustrated, not 3D render, not AI-looking, " +
+  "clean modern environments, hopeful and human, professional but approachable. No text, no logos, no watermarks, no posters.";
 
 const JOBS = [
   ["who-we-are", "A diverse team of happy pharmaceutical professionals collaborating around a bright modern laboratory bench, smiling, shaking hands, partnership and trust."],
@@ -30,7 +31,10 @@ async function gen(model, prompt, size) {
   const r = await fetch("https://api.openai.com/v1/images/generations", {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${KEY}` },
-    body: JSON.stringify({ model, prompt, size, n: 1 }),
+    body: JSON.stringify({
+      model, prompt, size, n: 1,
+      ...(model.startsWith("gpt-image") ? { quality: "high" } : { quality: "hd" }),
+    }),
   });
   const j = await r.json();
   if (!r.ok) throw new Error(JSON.stringify(j.error || j));
@@ -44,12 +48,18 @@ for (const [name, scene] of JOBS) {
   const prompt = `${scene} ${STYLE}`;
   let buf;
   try {
-    buf = await gen("gpt-image-1", prompt, "1536x1024");
-    console.log(`✓ ${name} (gpt-image-1)`);
+    buf = await gen("gpt-image-2", prompt, "1536x1024");
+    console.log(`✓ ${name} (gpt-image-2)`);
   } catch (e) {
-    console.warn(`gpt-image-1 failed for ${name}: ${e.message}. Trying dall-e-3...`);
-    buf = await gen("dall-e-3", prompt, "1792x1024");
-    console.log(`✓ ${name} (dall-e-3)`);
+    console.warn(`gpt-image-2 failed for ${name}: ${e.message}. Trying gpt-image-1...`);
+    try {
+      buf = await gen("gpt-image-1", prompt, "1536x1024");
+      console.log(`✓ ${name} (gpt-image-1)`);
+    } catch (e2) {
+      console.warn(`gpt-image-1 failed for ${name}: ${e2.message}. Trying dall-e-3...`);
+      buf = await gen("dall-e-3", prompt, "1792x1024");
+      console.log(`✓ ${name} (dall-e-3)`);
+    }
   }
   fs.writeFileSync(path.join(OUT.pathname, `${name}.png`), buf);
 }
