@@ -19,7 +19,6 @@ export default function SegmentsCards() {
         <div className="segments">
           <div className="segment" aria-label="Pharmaceutical distribution">
             <div className="segment__media">
-              <span className="tag">Segment 01</span>
               <img
                 src="/images/seg-pharma.png"
                 alt="Pharmaceutical capsules and tablets"
@@ -43,7 +42,6 @@ export default function SegmentsCards() {
 
           <div className="segment" aria-label="Nutraceutical distribution">
             <div className="segment__media">
-              <span className="tag">Segment 02</span>
               <img
                 src="/images/seg-nutra.png"
                 alt="Nutraceutical supplement capsules"

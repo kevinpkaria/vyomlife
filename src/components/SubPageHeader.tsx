@@ -3,8 +3,6 @@ import Link from "next/link";
 export default function SubPageHeader({
   group,
   page,
-  parentItems,
-  currentHref,
   title,
   intro,
 }: {
@@ -33,19 +31,6 @@ export default function SubPageHeader({
             <p className="subpage__intro">{intro}</p>
           </div>
         </div>
-
-        <nav className="subpage__siblings" aria-label={`${group} sections`}>
-          {parentItems.map((it) => (
-            <Link
-              key={it.href}
-              href={it.href}
-              className="subpage__sibling"
-              aria-current={it.href === currentHref ? "page" : undefined}
-            >
-              {it.label}
-            </Link>
-          ))}
-        </nav>
       </div>
     </header>
   );

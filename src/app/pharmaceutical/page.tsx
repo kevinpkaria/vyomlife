@@ -82,7 +82,6 @@ function SubSegmentBlock({ s }: { s: SubSegment }) {
   return (
     <article className="subseg">
       <div className="subseg__intro">
-        <div className="cap">{s.cap}</div>
         <h2 className="subseg__h">{s.title}</h2>
         <p className="subseg__tag">{s.tagline}</p>
         <p className="subseg__lead">{s.lead}</p>

@@ -60,7 +60,6 @@ export default function Industries() {
             <div key={i.n} className="industry">
               <img src={i.img} alt={i.t} />
               <div className="industry__body">
-                <div className="industry__num">№ {i.n}</div>
                 <h3 className="industry__t">{i.t}</h3>
                 <p className="industry__c">{i.c}</p>
               </div>
