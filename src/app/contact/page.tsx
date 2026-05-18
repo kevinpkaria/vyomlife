@@ -9,6 +9,14 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
+    <>
+    <div className="contact-banner">
+      <div className="shell">
+        <div className="contact-banner__figure">
+          <img src="/images/gen/contact.png" alt="Talk to the Vyom desk" loading="eager" />
+        </div>
+      </div>
+    </div>
     <section className="contact shell" id="partner">
       <div className="contact__left">
         <span className="eyebrow">Contact</span>
@@ -63,5 +71,6 @@ export default function ContactPage() {
 
       <ContactForm />
     </section>
+    </>
   );
 }

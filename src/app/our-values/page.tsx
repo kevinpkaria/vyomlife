@@ -49,6 +49,7 @@ export default function OurValues() {
         page="Our Values"
         parentItems={ABOUT_ITEMS}
         currentHref="/our-values"
+        image="/images/gen/our-values.png"
         title={
           <>
             Six values that <span className="hl">guide us.</span>

@@ -110,6 +110,7 @@ export default function Pharmaceutical() {
         page="Pharmaceutical"
         parentItems={SEGMENT_ITEMS}
         currentHref="/pharmaceutical"
+        image="/images/gen/pharmaceutical.png"
         title={
           <>
             Pharmaceutical <span className="hl">distribution.</span>

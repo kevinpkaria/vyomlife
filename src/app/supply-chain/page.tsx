@@ -44,6 +44,7 @@ export default function SupplyChain() {
         page="Supply Chain"
         parentItems={ABOUT_ITEMS}
         currentHref="/supply-chain"
+        image="/images/gen/supply-chain.png"
         title={
           <>
             Robust. Efficient. <span className="hl">End to end.</span>

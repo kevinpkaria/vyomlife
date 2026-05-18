@@ -5,6 +5,7 @@ export default function SubPageHeader({
   page,
   title,
   intro,
+  image,
 }: {
   group: string;
   page: string;
@@ -12,6 +13,7 @@ export default function SubPageHeader({
   currentHref: string;
   title: React.ReactNode;
   intro: React.ReactNode;
+  image?: string;
 }) {
   return (
     <header className="subpage">
@@ -31,6 +33,12 @@ export default function SubPageHeader({
             <p className="subpage__intro">{intro}</p>
           </div>
         </div>
+
+        {image && (
+          <div className="subpage__figure">
+            <img src={image} alt={`${page} — Vyom`} loading="eager" />
+          </div>
+        )}
       </div>
     </header>
   );

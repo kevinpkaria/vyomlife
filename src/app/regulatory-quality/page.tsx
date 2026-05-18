@@ -39,6 +39,7 @@ export default function RegulatoryQuality() {
         page="Regulatory & Quality"
         parentItems={ABOUT_ITEMS}
         currentHref="/regulatory-quality"
+        image="/images/gen/regulatory-quality.png"
         title={
           <>
             Compliance is the <span className="hl">core of our work.</span>

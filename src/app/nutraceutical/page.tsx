@@ -92,6 +92,7 @@ export default function Nutraceutical() {
         page="Nutraceutical"
         parentItems={SEGMENT_ITEMS}
         currentHref="/nutraceutical"
+        image="/images/gen/nutraceutical.png"
         title={
           <>
             Nutraceutical <span className="hl">distribution.</span>

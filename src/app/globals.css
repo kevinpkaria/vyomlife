@@ -1290,6 +1290,34 @@ img, svg { display: block; max-width: 100%; }
   gap: clamp(28px, 5vw, 80px);
   align-items: end;
 }
+.subpage__figure {
+  margin-top: clamp(36px, 5vw, 64px);
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 21 / 9;
+  background: var(--bg-soft);
+}
+.subpage__figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 700px) {
+  .subpage__figure { aspect-ratio: 4 / 3; margin-top: 28px; }
+}
+.contact-banner { padding-top: clamp(120px, 16vh, 180px); }
+.contact-banner__figure {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 21 / 9;
+  background: var(--bg-soft);
+}
+.contact-banner__figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.contact-banner + .contact { padding-top: clamp(40px, 6vw, 72px) !important; }
+@media (max-width: 700px) {
+  .contact-banner__figure { aspect-ratio: 4 / 3; }
+}
 .subpage__title {
   font-size: clamp(40px, 6.4vw, 88px);
   font-weight: 600;

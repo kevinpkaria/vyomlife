@@ -16,6 +16,7 @@ export default function WhoWeAre() {
         page="Who We Are"
         parentItems={ABOUT_ITEMS}
         currentHref="/who-we-are"
+        image="/images/gen/who-we-are.png"
         title={
           <>
             Driven by science.

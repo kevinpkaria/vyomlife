@@ -49,6 +49,7 @@ export default function WhyChooseUs() {
         page="Why Choose Us"
         parentItems={ABOUT_ITEMS}
         currentHref="/why-choose-us"
+        image="/images/gen/why-choose-us.png"
         title={
           <>
             Six reasons partners <span className="hl">choose Vyom.</span>
